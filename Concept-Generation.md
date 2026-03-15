@@ -34,6 +34,9 @@
 1.  Data privacy for baby monitoring information
 1.  Cradle weight remain below a certain limit for portability
  
+### Problem Definition 1.1
+Design a smart baby monitoring cradle that monitors baby movement, crying sound, temperature, and mattress wetness to improve the baby’s safety and comfort and provide timely alerts to parents during abnormal conditions.
+
 ## Function
 1. Cradle should send alerts 
 1.  Cradle should detect if the cradle is wet
@@ -41,6 +44,9 @@
 1.  Cradle should notify parents via a mobile app
 1.  Cradle should also operate without internet connection
 1.  Cry detection
+
+### Problem Definition 1.2 
+Design a smart baby monitoring cradle that monitors baby movement, crying sound, temperature, and mattress wetness to improve the baby’s safety and comfort and provide timely alerts to parents during abnormal conditions.The cradle system must be compact and portable, with a total volume not exceeding *6 cubic feet, capable of safely supporting a baby weighing up to **15 kg
 
 ## Constraints
 1. Sound level of alerts remain within safe limits
@@ -50,3 +56,5 @@
 1.  Battery backup duration limited by design constraints
 1.  All components will be selected to strictly stay within this cost limit. i.e. Rs 6000/-
 1.  prototype should be made of easily available sensors
+
+### Problem Definition 1.3                                                                                                                                                                                                                                                                                                                                                       Design a smart baby monitoring cradle that monitors baby movement, crying sound, temperature, and mattress wetness to improve the baby’s safety and comfort and provide timely alerts to parents during abnormal conditions.The cradle system must be compact and portable, with a total volume not exceeding *6 cubic feet, capable of safely supporting a baby weighing up to **15 kg. Total development cost should not exceed *₹6000**, The system should detect baby movement, crying sound, temperature, and mattress wetness using sensors, process the data through a microcontroller, and notify parents through a buzzer and mobile notification when abnormal conditions are detected.
