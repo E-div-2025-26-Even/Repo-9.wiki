@@ -60,3 +60,13 @@ Design a smart baby monitoring cradle that monitors baby movement, crying sound,
 ### Problem Definition 1.3                                                                                                                                                                                                                                                                                                                                                       
 
 Design a smart baby monitoring cradle that monitors baby movement, crying sound, temperature, and mattress wetness to improve the baby’s safety and comfort and provide timely alerts to parents during abnormal conditions. The cradle system must be compact and portable, with a total volume not exceeding *6 cubic feet, capable of safely supporting a baby weighing up to **15 kg. Total development cost should not exceed *₹6000**, The system should detect baby movement, crying sound, temperature, and mattress wetness using sensors, process the data through a microcontroller, and notify parents through a buzzer and mobile notification when abnormal conditions are detected.
+
+# Team Information
+
+|SI.No|Student Name|USN|
+|-----|------------|---|
+|1|Gururaj A Shirur|01FE25BCS373|
+|2|Kishlay Kaushik|01FE25BCS374|
+|3|Sugam Nayak|01FE25BCS368|
+|4|Sejal Kinikar|01FE25BCS372|
+|5|Khushi Chavalagi|01FE25BCS379|
