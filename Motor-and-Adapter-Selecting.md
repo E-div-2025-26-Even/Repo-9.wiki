@@ -4,13 +4,13 @@
 
 ### Mass Calculation
 
-| Component | Mass (kg) |
-|-----------|----------:|
-| Acrylic Structure | 2.91 |
-| Nylon Rods and Fasteners | 0.10 |
-| Electronic Components | 0.20 |
-| Design Load (Baby Weight) | 2.00 |
-| **Total Mass** | **5.21** |
+| Component                 | Mass (kg) |
+| ------------------------- | --------: |
+| Acrylic Structure         |      2.91 |
+| Nylon Rods and Fasteners  |      0.10 |
+| Electronic Components     |      0.20 |
+| Design Load (Baby Weight) |      2.00 |
+| **Total Mass**            |  **5.21** |
 
 ### Force Calculation
 
@@ -46,13 +46,15 @@ T(total) = 2.56 × 1.5
 
 T(total) = **3.84 N·m**
 
+T(total) = **3840 N-mm**
+
 ### Motor Selection
 
-**Selected Motor:** 5 V Metal Gear Motor  
-**Motor Speed:** 40 RPM  
-**Current Rating:** 300 mA  
+**Selected Motor:** 12 V Metal Gear Motor
+**Motor Speed:** 30 RPM
+**Current Rating:** 300 mA
 
-The selected 40 RPM metal gear motor provides smooth and controlled oscillatory motion for the cradle. The low-speed operation ensures safe rocking while minimizing vibration and power consumption.
+The selected 12 V, 30 RPM metal gear motor provides smooth and controlled oscillatory motion for the cradle. The low-speed operation ensures safe and comfortable rocking while minimizing vibration and power consumption. The motor provides sufficient torque to drive the crank-and-rod mechanism used in the cradle.
 
 ---
 
@@ -88,17 +90,23 @@ I(rated) = **708 mA**
 
 Supply Voltage:
 
-V = **5 V**
+V = **12 V**
 
 ## Final Adapter Selection
 
-Based on the total current requirement and safety margin, a **5 V, 2 A DC adapter** is suitable for powering the complete smart baby cradle system.
+Based on the total current requirement and safety margin, a **12 V, 2 A DC adapter** is suitable for powering the complete smart baby cradle system.
 
-| Component | Current |
-|-----------|--------:|
-| 5 V Metal Gear Motor | 300 mA |
-| ESP32 | 200 mA |
-| Sensors | 90 mA |
-| **Total Current Requirement** | **590 mA** |
-| **Rated Current** | **708 mA** |
-| **Selected Adapter** | **5 V, 2 A** |
+| Component                          |       Current |
+| ---------------------------------- | ------------: |
+| 12 V Metal Gear Motor              |        300 mA |
+| ESP32                              |        200 mA |
+| Motion, Sound and Moisture Sensors |         90 mA |
+| **Total Current Requirement**      |    **590 mA** |
+| **Rated Current**                  |    **708 mA** |
+| **Selected Adapter**               | **12 V, 2 A** |
+
+
+
+
+
+## Note: **Design Load:** The cradle was designed considering a maximum baby weight of 2 kg for prototype evaluation.
